@@ -1,0 +1,19 @@
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs
+.vscode/
+.idea/
+
+# You may want to uncomment these if your datasets/models become too large for GitHub:
+# data/raw/
+# models/
